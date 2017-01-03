@@ -1,5 +1,5 @@
 ##Nameless Plugin: todo
 
-* Group synchronisation with Vault
+* Group synchronisation
 * Private message synchronisation (website -> ingame only)
 * Automatically update site usernames
