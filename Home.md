@@ -2,7 +2,7 @@ Welcome to the Nameless-Plugin wiki!
 
 The plugin itself is in alpha not even pre-released.
 
-Pre release 1 date: March - April 2017
+Pre-release 1 date: 21 June
 
 Main Authors: 
   - IsS127
