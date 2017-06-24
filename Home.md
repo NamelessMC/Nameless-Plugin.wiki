@@ -1,12 +1,10 @@
-Welcome to the Nameless-Plugin wiki!
+![Banner](https://plugin.namelessmc.com/images/Banner.png)
+The NamelessPlugin is an official spigot/bungeecord plugin (other platforms coming soon) for your NamelessMC, it links your server with your website.
+PLUGIN IS CURRENTLY IN PRE RELEASE 1, ANY BUGS REPORT HERE
 
-The plugin itself is in alpha not even pre-released.
-
-Pre-release 1 date: 21 June
-
-Main Authors: 
-  - IsS127
-  - Lmmb74 (Hasnt been online for a while)
-  - (Samerton)
-
-Contributors: https://github.com/NamelessMC/Nameless-Plugin/graphs/contributors
+![Other](https://plugin.namelessmc.com/images/Other.png)
+If you need any support or would like to make any requests, feel free to contact us either:
+    within our [Spigot Thread](https://www.spigotmc.org/threads/official-namelessplugin.250309/)
+    on GitHub(here)
+    on Discord[<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/J6QsVaP)
+    on the [Nameless Forum](https://namelessmc.com/forum/view_forum/?fid=12)
