@@ -1,5 +1,5 @@
 ![Features](https://plugin.namelessmc.com/images/Features.png)
-##Current Features
+## Current Features
 
     Custom Name commands
     Register Command
@@ -14,7 +14,7 @@
     Update Checker
     Supports Bungeecord, Spigot.
 
-##Upcomming Features
+## Upcomming Features
 
     Add Sponge support(Maybe even PE Later)
     View Conversations & reply
