@@ -3,7 +3,7 @@ The NamelessPlugin is an official spigot/bungeecord plugin (other platforms comi
 PLUGIN IS CURRENTLY IN PRE RELEASE 1, ANY BUGS REPORT HERE
 
 ![Other](https://plugin.namelessmc.com/images/Other.png)
-If you need any support or would like to make any requests, feel free to contact us either:
+    If you need any support or would like to make any requests, feel free to contact us either:
     within our [Spigot Thread](https://www.spigotmc.org/threads/official-namelessplugin.250309/)
     on GitHub(here)
     on Discord[<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/J6QsVaP)
