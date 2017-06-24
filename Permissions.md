@@ -1,4 +1,4 @@
-[https://plugin.namelessmc.com/images/Permissions.png](Permissions)
+![Permissions](https://plugin.namelessmc.com/images/Permissions.png)
 
     namelessmc.main, main command.
     namelessmc.register, register command
