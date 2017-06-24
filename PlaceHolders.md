@@ -1,4 +1,4 @@
-![PlaceHolders](https://plugin.namelessmc.com/images/PlaceHolders.png)
+![PlaceHolders](https://plugin.namelessmc.com/images/Placeholders.png)
 
 ## MVdW Placeholders & PlaceHolderAPI
 
