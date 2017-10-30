@@ -1,4 +1,5 @@
 # Group Synchronization
+The synchronization is from server -> website.
 ## Configuration
 1. Go into your website -> admincp -> users & groups -> groups and copy the group id you want to sync with.
 2. Go into your plugins folder --> NamelessMC -> GroupSynchorationPermissions.yml and edit/create the groupID : permission.
