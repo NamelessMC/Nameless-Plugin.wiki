@@ -1,4 +1,7 @@
 ![Commands](https://plugin.namelessmc.com/images/Commands.png)
+
+# WARNING: THIS WIKI PAGE IS FOR THE V1 PLUGIN ONLY
+
 ## Configuration
 Should be really simple, just go into the NamelessMC Folder and set one of the options to true ex. Alone -> Use: true and edit the commands.
 
