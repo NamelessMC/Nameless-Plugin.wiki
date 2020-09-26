@@ -1,4 +1,7 @@
 ![Features](https://plugin.namelessmc.com/images/Features.png)
+
+# WARNING: THIS WIKI PAGE IS FOR THE V1 PLUGIN ONLY
+
 ## Current Features
 
     Custom Name commands
