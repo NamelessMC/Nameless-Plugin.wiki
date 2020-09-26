@@ -1,3 +1,6 @@
+
+# WARNING: THIS WIKI PAGE IS FOR THE V1 PLUGIN ONLY
+
 ![Installation](https://plugin.namelessmc.com/images/Installation.png)
 1. First Download it from https://www.spigotmc.org/resources/official-namelessplugin.42698/.
 2. Drag it into your plugins folder.
