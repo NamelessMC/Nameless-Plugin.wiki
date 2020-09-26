@@ -1,3 +1,6 @@
+
+# WARNING: THIS WIKI PAGE IS FOR THE V1 PLUGIN ONLY
+
 # Group Synchronization
 The synchronization is from server -> website.
 ## Configuration
