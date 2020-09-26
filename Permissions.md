@@ -1,3 +1,6 @@
+
+# WARNING: THIS WIKI PAGE IS FOR THE V1 PLUGIN ONLY
+
 ![Permissions](https://plugin.namelessmc.com/images/Permissions.png)
 
     namelessmc.main, main command.
