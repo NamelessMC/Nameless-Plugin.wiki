@@ -6,7 +6,7 @@ The server data sender sends information about the server and online players to 
 # Mapping server ranks to website ranks
 In the website control panel, configure which server ranks correspond to which website ranks. Any ranks that you do not add here will not be synced.
 
-Unfortunately, you can't just select an in-game rank using a drop down right now. Please upvote [this issue](https://github.com/NamelessMC/Nameless/issues/1585)!
+Unfortunately, you can't just select an in-game rank using a drop down right now. This feature is coming in version 2.0.0-pr8
 
 ## Getting rank names manually (for online players only)
 1. Enable `api-debug-mode` in `config.yml` and **restart** the server
