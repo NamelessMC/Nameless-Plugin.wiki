@@ -4,7 +4,7 @@ Please note that this (and every other part of the plugin) will not work if your
 The server data sender sends information about the server and online players to the website. That includes ranks, so to sync ranks the server data sender needs to work. In the website control panel, add the spigot server (Integrations > Minecraft > Minecraft Servers). NamelessMC will give the server an ID. Set `server-id` in `config.yml` to this ID.
 
 # Mapping server ranks to website ranks
-In the website control panel, configure which server ranks correspond to which website ranks. Any ranks that you do not add here will not be synced.
+In the website control panel (API > Group sync), configure which server ranks correspond to which website ranks. Any ranks that you do not add here will not be synced.
 
 Unfortunately, you can't just select an in-game rank using a drop down right now. This feature is coming in version 2.0.0-pr8
 
