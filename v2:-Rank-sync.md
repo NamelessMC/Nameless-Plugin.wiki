@@ -11,7 +11,7 @@ Unfortunately, you can't just select an in-game rank using a drop down right now
 ## Getting rank names manually (for online players only)
 1. Enable `api-debug-mode` in `config.yml` and **restart** the server
 2. Wait for a server data sender log message to appear in the console
-3. Copy the parameters part of the log message (look for `NamelessAPI > Parameters: info=%7B%22`
+3. Copy the parameters part of the log message (look for `NamelessAPI > Parameters: info=%7B%22`)
 4. Paste in here: https://www.urldecoder.org/
 5. Now copy paste here: https://jsonformatter.curiousconcept.com/
 6. Have a look at the result, you should be able to find the rank names there.
