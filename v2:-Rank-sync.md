@@ -6,9 +6,9 @@ The server data sender sends information about the server and online players to 
 # Mapping server ranks to website ranks
 In the website control panel (API > Group sync), configure which server ranks correspond to which website ranks. Any ranks that you do not add here will not be synced.
 
-Unfortunately, you can't just select an in-game rank using a drop down right now. This feature is coming in version 2.0.0-pr8
-
 ## Getting rank names manually (for online players only)
+If you are on pr7 you will need to use this method. pr8+ has a simple dropdown for rank names.
+
 1. Enable `api-debug-mode` in `config.yml` and **restart** the server
 2. Wait for a server data sender log message to appear in the console
 3. Copy the parameters part of the log message (look for `NamelessAPI > Parameters: info=%7B%22`)
