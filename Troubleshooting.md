@@ -2,7 +2,7 @@ If you get nullpointerexceptions in the console while the server is running, whe
 
 If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below
 
-* For v2-pr7 use version beta-32, for v2-pr8, v2-pr9 use 1.0.0-alpha
+* For v2-pr7 use plugin version [beta-32](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/download?version=309592), for v2-pr8, v2-pr9 use the [latest version](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032)
 * Make sure the api is enabled in StaffCP
 * Make sure that legacy api is disabled (skip if you are using v2-pr8+)
 * If you're using pr9, make sure to update the endpoints as explained in the [installation instructions](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/)
