@@ -1,6 +1,4 @@
-If you get nullpointerexceptions in the console while the server is running, when using plugin commands, etc. restart the server. These errors happen when the plugin failed to load, so have a look at the console for any errors at startup. It's probably one of the errors below.
-
-If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below
+If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below. If you don't, it could be a plugin bug, please let us know in #v2-spigot-plugin on discord
 
 * For v2-pr7 use plugin version [beta-32](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/download?version=309592), for v2-pr9 use the [latest version](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032)
 * If you are using pr8, update to pr9 first
