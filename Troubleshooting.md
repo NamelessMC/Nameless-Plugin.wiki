@@ -1,16 +1,26 @@
-If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below. If you don't, it could be a plugin bug, please let us know in #v2-spigot-plugin on discord
+## Malformed json
+Errors:
+* `MalformedJsonException`
+* `JsonSyntaxException`
+* `Use JsonReader.setLenient(true) to accept malformed JSON`
+* `Not a JSON Object: null`
 
-* For v2-pr7 use plugin version [beta-32](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/download?version=309592), for v2-pr9 use the [latest version](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032)
-* If you are using pr8, update to pr9 first
+Possible solutions and tips:
+* The plugin only works on pr9. No other NamelessMC version is supported.
+* Make sure you're using the v2 plugin, which can be downloaded here: [stable](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032) or [beta](https://ci.derkad.es/job/Nameless%20Plugin/)
 * Make sure the API is enabled in StaffCP > Configuration > API
-* Make sure that legacy API is disabled (only for v2-pr7)
-* If you're using pr9, make sure to update the endpoints as explained in the [installation instructions](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/). Do NOT update the endpoints if you are using pr7!
+* Make sure to update the endpoints as explained in the [installation instructions](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/).
 * The API URL should be in this format: `http(s)://yoursite.com/index.php?route=/api/v2/API_KEY`.
+* `http(s)` means `http` or `https`, do not enter `http(s)`
 * Make sure the URL does not redirect. For example, if your website uses `https://` it is very important that the API URL uses `https://` not `http://`
 * Go to the address in your browser. Does it work? If it says "invalid api method" somewhere it **works** (invalid API method IS \***NOT**\* AN ERROR).
 * Does the plugin error contain "response code 301" (or 302 or 303)? Change http:// to https:// in your API url
-* Are you using free webhosting? Don't, they block access to stuff like this. Switch to [named hosting](https://namedhosting.com) or [namelesshosting](https://namelesshosting.com) instead (also free).
-* If you have access to a linux command line, run `curl yourapiurl`, it should say "Invalid API method", if it does not, use `curl -v yourapiurl` to get more information.
+* Are you using free webhosting? Don't, they block access to stuff like this. Switch to [named hosting](https://namedhosting.com) (with FTP) or [namelesshosting](https://namelesshosting.com) (no FTP) instead.
 * Are you using CloudFlare? Either use the non-CloudFlare webserver address in config.yml, or find a way to exempt plugin requests from CloudFlare checks. [This CloudFlare support page](https://support.cloudflare.com/hc/en-us/articles/200504045-Using-CloudFlare-with-your-API) may help. [Example by KentuckyFriedData in discord](https://cdn.discordapp.com/attachments/471036966276825098/678630234685177865/unknown.png)
-* If you are getting `MalformedJsonException: Use JsonReader.setLenient(true)` errors but not using cloudflare it's probably your webhost messing with the plugin's requests. If you are using shared hosting, contact them.
-* Restart your server, maybe it was an old error
+* Restart your server
+
+## API error 20 with report command
+Update to plugin version 1.1.2 and make sure to update the endpoints files again.
+
+## API error 25 every 10 seconds
+[Group sync is broken (website bug)](https://github.com/NamelessMC/Nameless/issues/2036)
