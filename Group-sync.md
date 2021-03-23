@@ -3,8 +3,8 @@ Please note that this (and every other part of the plugin) will not work if your
 ## Enable server data sender
 The server data sender sends information about the server and online players to the website. That includes ranks, so to sync ranks the server data sender needs to work. In the website control panel, add the spigot server (Integrations > Minecraft > Minecraft Servers). NamelessMC will give the server an ID. Set `server-id` in `config.yml` to this ID.
 
-## Mapping server ranks to website ranks
-In the website control panel (StaffCP > Configuration > API > Group sync), configure which server ranks correspond to which website ranks. Any ranks that you do not add here will not be synced.
+## Mapping server groups to website groups
+In the website control panel (StaffCP > Configuration > API > Group sync), configure which server groups correspond to which website groups. Any groups that you do not add here will not be synced.
 
 ### Getting rank names manually (for online players only)
 If you are on pr7 you will need to use this method. pr8+ has a simple dropdown for rank names.
