@@ -5,13 +5,3 @@ The server data sender sends information about the server and online players to 
 
 ## Mapping server groups to website groups
 In the website control panel (StaffCP > Configuration > API > Group sync), configure which server groups correspond to which website groups. Any groups that you do not add here will not be synced.
-
-### Getting rank names manually (for online players only)
-If you are on pr7 you will need to use this method. pr8+ has a simple dropdown for rank names.
-
-1. Enable `api-debug-mode` in `config.yml` and **restart** the server
-2. Wait for a server data sender log message to appear in the console
-3. Copy the parameters part of the log message (look for `NamelessAPI > Parameters: info=%7B%22`)
-4. Paste in here: https://www.urldecoder.org/
-5. Now copy paste here: https://jsonformatter.curiousconcept.com/
-6. Have a look at the result, you should be able to find the rank names there.
