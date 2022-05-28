@@ -12,7 +12,7 @@
 - `settings`
   - `language` string
   - `server-data-sender` boolean
-  - `upload-placeholders` boolean
+  - `server-data-sender-placeholders` boolean
   - `auto-ban-on-website` boolean
   - `not-registered-join-message` boolean
   - `user-sync-whitelist` boolean
