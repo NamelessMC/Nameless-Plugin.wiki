@@ -2,7 +2,7 @@
 - `version` string - Plugin version
 - `platform`
   - `internal-name` string - The name of the maven module for this platform, e.g. `sponge7`, `sponge8`, `bungeecord`, `paper`, `spigot`
-  - `external-name` string - Platform name as reported by the platform itself (expect to see all kinds of weird forks)
+  - `external-name` string - Platform name as reported by the platform itself (expect to see all kinds of weird forks). This could potentially be personally identifiable information, maybe we shouldn't send this.
   - `version` string - Platform version as reported by the platform itself
   - `java-version` int - Java version
 - `system`
