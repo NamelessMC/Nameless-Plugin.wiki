@@ -10,13 +10,13 @@
 - `stats`
   - `api-working` boolean - Whether the API website connection is working
 - `settings`
+  - `language` string
   - `server-data-sender` boolean
   - `upload-placeholders` boolean
-  - `language` string
   - `auto-ban-on-website` boolean
   - `not-registered-join-message` boolean
   - `user-sync-whitelist` boolean
   - `user-sync-bans` boolean
   - `announcements` boolean
   - `websend-command-executor` boolean
-  - `websend-console-capture` boolean
+  - `websend-send-logs` boolean
