@@ -8,7 +8,7 @@
 - `system`
   - `os` string - Operating system name
 - `stats`
-  - `api-working` boolean - Whether the API website connection is working
+  - `api-working` boolean - Whether the API website connection is working, null if unknown
 - `settings`
   - `language` string
   - `server-data-sender` boolean
