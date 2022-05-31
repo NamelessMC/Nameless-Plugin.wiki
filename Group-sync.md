@@ -5,3 +5,6 @@ The server data sender sends information about the server and online players to 
 
 ## Mapping server groups to website groups
 In the website control panel (StaffCP > Configuration > API > Group sync), configure which server groups correspond to which website groups. Any groups that you do not add here will not be synced.
+
+## Troubleshooting
+https://docs.namelessmc.com/en/integrations/plugin-troubleshooting
