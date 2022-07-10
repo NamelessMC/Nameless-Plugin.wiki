@@ -27,6 +27,7 @@ A: Yes, you need Java 11. We use new Java APIs and some of our libraries require
 **Q: But my 1.8 server does not work with Java 8**
 
 A: 1.8 works fine with Java 11 or even Java 17. Just make sure to disable native transport in server.properties and complain to plugin developers if any of the plugins you use break. Or just update to Minecraft 1.18+ with plugins to allow old versions to join and to bring back old combat.
+
 **Q: I run a 1.7.10/1.12.2 modded server**
 
 A: Old modded servers do seem to require Java 8 still, unfortunately. Consider using a proxy like Velocity, and installing the plugin on your proxy to make commands available to users on your modded servers.
