@@ -13,3 +13,21 @@
 *It might work on older versions, but we only test and support the most recent versions. There is no reason to use an old version of BungeeCord, even the latest BungeeCord version still supports old Minecraft versions.
 
 **There's [a bug](https://github.com/PaperMC/Velocity/pull/698) in the current stable velocity version, so you have to use a development version.
+
+## FAQ
+
+**Q: I have a BungeeCord server, should I install the plugin on my proxy or on my Spigot servers?**
+
+A: Group sync only supports one server, so unless you want to use PlaceholderAPI placeholders you should only install the plugin on your proxy server.
+
+**Q: Do I really need Java 11? Will you make the plugin compatible with Java 8?**
+
+A: Yes, you need Java 11. We use new Java APIs and some of our libraries require newer Java. We are not going to make the plugin work on older Java versions. Please update.
+
+**Q: But my 1.8 server does not work with Java 8**
+
+A: 1.8 works fine with Java 11 or even Java 17. Just make sure to disable native transport in server.properties and complain to plugin developers if any of the plugins you use break. Or just update to Minecraft 1.18+ like 95% of plugin users!
+
+**Q: I run a 1.7.10/1.12.2 modded server**
+
+A: Old modded servers do seem to require Java 8 still, unfortunately. Consider using a proxy like Velocity, and installing the plugin on your proxy to make commands available to users on your modded servers.
