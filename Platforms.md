@@ -3,7 +3,7 @@
 | bungeecord | Recent* BungeeCord (or forks) | 11
 | oldbukkit | Bukkit 1.6 and early 1.7 (before UUID support) | 11
 | paper | Modern paper (1.18, 1.19) | 17
-| spigot | Various versions of Spigot and forks, Minecraft 1.17.10-1.19 | 11
+| spigot | Various versions of Spigot and forks, Minecraft 1.7.10-1.19 | 11
 | sponge7 | Sponge API level 7.4, Minecraft 1.12.2 | 11
 | sponge8 | Sponge API level 8.1, Minecraft 1.16.5 | 17?
 | sponge9 | Sponge API level 9.0, Minecraft 1.18.2 | 17
@@ -24,7 +24,7 @@ A: Group sync only supports one server, so unless you want to use PlaceholderAPI
 
 A: Yes, you need Java 11. We use new Java APIs and some of our libraries require newer Java. We are not going to make the plugin work on older Java versions. Please update.
 
-**Q: But my 1.8 server does not work with Java 8**
+**Q: But my 1.8 server does not work with Java 11**
 
 A: 1.8 works fine with Java 11 or even Java 17. Just make sure to disable native transport in server.properties and complain to plugin developers if any of the plugins you use break. Or just update to Minecraft 1.18+ with plugins to allow old versions to join and to bring back old combat.
 
