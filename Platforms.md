@@ -14,7 +14,7 @@
 
 **There's [a bug](https://github.com/PaperMC/Velocity/pull/698) in the current stable velocity version, so you have to use a development version.
 
-***Some forks like "Aegis" do not work because they include outdated dependencies. Just use regular BungeeCord/Waterfall.
+***Some forks like "Aegis" do not work because they include outdated dependencies.
 
 ## FAQ
 
