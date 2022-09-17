@@ -32,4 +32,4 @@ A: 1.8 works fine with Java 11 or even Java 17. Just make sure to disable native
 
 **Q: I run a 1.7.10/1.12.2 modded server**
 
-A: Old modded servers do seem to require Java 8 still, unfortunately. Consider using a proxy like Velocity, and installing the plugin on your proxy to make commands available to users on your modded servers.
+A: Old modded servers do seem to require Java 8 still, unfortunately. Consider using a proxy like Velocity or Waterfall, and installing the plugin there. This way, you will still have plugin commands available to users on your modded server(s).
