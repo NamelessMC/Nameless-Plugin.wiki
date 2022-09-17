@@ -20,7 +20,7 @@
 
 **Q: I have a BungeeCord server, should I install the plugin on my proxy or on my Spigot servers?**
 
-A: Group sync only supports one server, so unless you want to use PlaceholderAPI placeholders you should only install the plugin on your proxy server.
+A: Group sync only supports one server, so installing the plugin only on the proxy server is usually recommended. However, install the plugin on your backend servers if you need to use features only available in the Bukkit version, like PlaceholderAPI placeholders. Or, if you don't use LuckPerms you will need to go with the Bukkit version. The plugin only supports LuckPerms and Vault for permissions.
 
 **Q: Do I really need Java 11? Will you make the plugin compatible with Java 8?**
 
