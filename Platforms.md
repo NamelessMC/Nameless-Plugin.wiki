@@ -5,7 +5,7 @@
 | paper | Modern paper (1.18, 1.19) | 17
 | spigot | Various versions of Spigot and forks, Minecraft 1.7.10-1.19 | 11
 | sponge7 | Sponge API level 7.4, Minecraft 1.12.2 | 11
-| sponge8 | Sponge API level 8.1, Minecraft 1.16.5 | 17?
+| sponge8 | Sponge API level 8.1, Minecraft 1.16.5 | 17
 | sponge9 | Sponge API level 9.0, Minecraft 1.18.2 | 17
 | velocity | Velocity development builds** | 11
 
@@ -33,3 +33,7 @@ A: 1.8 works fine with Java 11 or even Java 17. Just make sure to disable native
 **Q: I run a 1.7.10/1.12.2 modded server**
 
 A: Old modded servers do seem to require Java 8 still, unfortunately. Consider using a proxy like Velocity or Waterfall, and installing the plugin there. This way, you will still have plugin commands available to users on your modded server(s).
+
+**Q: Why do some versions require Java 17?**
+
+A: Newer versions of Minecraft require Java 17. As a result, projects like Paper and Sponge have decided to require Java 17 for their APIs as well. Any plugin depending on the API as a dependency, also needs to be compiled using Java 17. And being compiled with Java 17 means it requires at least Java 17 to run.
