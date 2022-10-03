@@ -6,7 +6,7 @@
 | spigot | Various versions of Spigot and forks, Minecraft 1.7.10-1.19 | 11
 | sponge7 | Sponge API level 7.4, Minecraft 1.12.2 | 11
 | sponge8 | Sponge API level 8.1, Minecraft 1.16.5 | 17
-| sponge9 | Sponge API level 9.0, Minecraft 1.18.2 | 17
+| sponge9 | Sponge API level 9.0, Minecraft 1.17-1.18.2 | 17
 | velocity | Velocity development builds** | 11
 
 
