@@ -32,8 +32,8 @@ A: 1.8 works fine with Java 11 or even Java 17. Just make sure to disable native
 
 **Q: I run a 1.7.10/1.12.2 modded server**
 
-A: Old modded servers do seem to require Java 8 still, unfortunately. Consider using a proxy like Velocity or Waterfall, and installing the plugin there. This way, you will still have plugin commands available to users on your modded server(s).
+A: Old modded servers do require Java 8 still, unfortunately. Consider using a proxy like Velocity or Waterfall, and installing the plugin there. This way, you will still have plugin commands available to users on your modded server(s).
 
 **Q: Why do some versions require Java 17?**
 
-A: Newer versions of Minecraft require Java 17. As a result, projects like Paper and Sponge have decided to require Java 17 for their APIs as well. Any plugin depending on the API as a dependency, also needs to be compiled using Java 17. And being compiled with Java 17 means it requires at least Java 17 to run.
+A: Newer versions of Minecraft require Java 17. As a result, projects like Paper and Sponge have decided to require Java 17 for their APIs as well. Any plugin depending on the API as a dependency, also needs to be compiled using Java 17. And being compiled with Java 17 means it requires at least Java 17 to run. This is not an issue, since your server jar also requires Java 17 to run in that case.
