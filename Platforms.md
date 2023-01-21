@@ -14,7 +14,7 @@
 
 **There's [a bug](https://github.com/PaperMC/Velocity/pull/698) in the current stable velocity version, so you have to use a development version.
 
-***Some forks do not work because they include outdated dependencies. In general you should probably avoid paid forks with "security fixes".
+***Some forks do not work because they include outdated dependencies. In general you should probably avoid paid forks with "optimizations" or "security fixes".
 
 ## FAQ
 
