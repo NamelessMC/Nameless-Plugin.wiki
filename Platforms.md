@@ -7,12 +7,12 @@
 | sponge7 | Sponge API level 7.4, Minecraft 1.12.2 | 11
 | sponge8 | Sponge API level 8.1, Minecraft 1.16.5 | 17
 | sponge9 | Sponge API level 9.0, Minecraft 1.17-1.18.2 | 17
-| velocity | Velocity development builds** | 11
+| velocity | Velocity 3.2.0+** | 11
 
 
 *It might work on older versions, but we only test and support the most recent versions. There is no reason to use an old version of BungeeCord, even the latest BungeeCord version still supports old Minecraft versions.
 
-**There's [a bug](https://github.com/PaperMC/Velocity/pull/698) in the current stable velocity version, so you have to use a development version.
+**There's [a bug](https://github.com/PaperMC/Velocity/pull/698) in older velocity versions which means plugin commands may not return a response.
 
 ***Some forks do not work because they include outdated dependencies. In general you should probably avoid paid forks with "optimizations" or "security fixes".
 
