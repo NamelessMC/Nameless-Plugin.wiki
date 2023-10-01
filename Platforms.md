@@ -2,7 +2,7 @@
 | - | - | - | -
 | bungeecord | Recent* BungeeCord (or forks***) | 11
 | oldbukkit | Bukkit 1.6 and early 1.7 (before UUID support) | 11 | NOT 1.16/1.17!
-| paper | Paper 1.18+ | 17 | NOT for old paper!
+| paper | Paper 1.18+ | 17 | Use `spigot` for older paper
 | spigot | Spigot and forks, Minecraft 1.7.10-1.20 | 11 | Probably the one you need
 | sponge7 | Sponge API level 7.4, Minecraft 1.12.2 | 11
 | sponge8 | Sponge API level 8.1, Minecraft 1.16.5 | 17
