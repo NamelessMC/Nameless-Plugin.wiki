@@ -1,5 +1,5 @@
 | Platform name | Platform version, Minecraft version | Minimum Java version | Additional notes
-| - | - | -
+| - | - | - | -
 | bungeecord | Recent* BungeeCord (or forks***) | 11
 | oldbukkit | Bukkit 1.6 and early 1.7 (before UUID support) | 11 | NOT 1.16/1.17
 | paper | Modern paper (1.18, 1.19, 1.20) | 17
