@@ -1,7 +1,7 @@
 | Platform name | Platform version, Minecraft version | Minimum Java version
 | - | - | -
 | bungeecord | Recent* BungeeCord (or forks***) | 11
-| oldbukkit | Bukkit 1.6 and early 1.7 (before UUID support) | 11
+| oldbukkit | Bukkit 1.6 and early 1.7 (before UUID support) (NOT 1.16/1.17!!) | 11
 | paper | Modern paper (1.18, 1.19, 1.20) | 17
 | spigot | Various versions of Spigot and forks, Minecraft 1.7.10-1.20 | 11
 | sponge7 | Sponge API level 7.4, Minecraft 1.12.2 | 11
